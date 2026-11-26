@@ -4,7 +4,6 @@ A small **SIMD (Single Instruction, Multiple Data)** processor written in VHDL a
 
 > **Example:** instruction `000` (A + B) at address 0 → ALU 1 computes 1 + 1 = **2** while ALU 2 computes 8 + 1 = **9**, in the same cycle
 
-*ENGG 3050 Lab 3, University of Guelph*
 
 ---
 
