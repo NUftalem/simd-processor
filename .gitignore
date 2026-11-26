@@ -1,0 +1,17 @@
+# Generated Vivado project (rebuild with scripts/create_project.tcl)
+vivado_project/
+
+# Vivado generated folders and files
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.bit
